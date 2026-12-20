@@ -1,0 +1,10 @@
+﻿bvets scenario 2.00
+
+title=内部(10:05)→近畿日本四日市(10:23)
+route=k3b_dev\railway\mie\maps\map_s.txt
+routetitle=三重交通三重線
+vehicle=k3b_dev\train\sangi200_k77\vehicle\4401_vehicle.txt
+vehicletitle=三重交通モ4400形モ4401
+author=k3b_dev
+image=k3b_dev\railway\mie\img_s.bmp
+comment=ver.2.00

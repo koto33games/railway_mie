@@ -1,3 +1,8 @@
 bvets sound list 2.00
 
 crs,sounds\crs.wav,8
+
+accel,sounds\accel.wav,8
+decel,sounds\decel.wav,8
+roll,sounds\roll.wav,8
+stationary,sounds\stationary.wav,8
