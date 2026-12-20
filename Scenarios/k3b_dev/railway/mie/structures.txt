@@ -5,7 +5,19 @@ grass,structures\ground\grass.x
 river,structures\ground\river.x
 
 rail,structures\rail\762.x
+1435,structures\rail\1435.x
 rail_brg,structures\rail\bridge.x
+762_100,structures\rail\762_100.x
+1435_100,structures\rail\1435_100.x
+
+point_l1a,structures\rail\point_l1a.x
+point_l1b,structures\rail\point_l1b.x
+point_l2a,structures\rail\point_l2a.x
+point_l2b,structures\rail\point_l2b.x
+point_r1a,structures\rail\point_r1a.x
+point_r1b,structures\rail\point_r1b.x
+point_r2a,structures\rail\point_r2a.x
+point_r2b,structures\rail\point_r2b.x
 
 pier1,structures\bridge\pier1.x
 pocket,structures\ground\pocket.x
@@ -16,8 +28,15 @@ pole2,structures\pole\pole2.x
 pole3,structures\pole\pole3.x
 pole4,structures\pole\pole4.x
 pole5,structures\pole\pole5.x
-cable25,structures\pole\cable25.x
-cable45,structures\pole\cable45.x
+pole6,structures\pole\pole6.x
+pole_brg,structures\pole\pole_brg.x
+k_pole2,structures\pole\k_pole2.x
+k_pole3,structures\pole\k_pole3.x
+k_pole4,structures\pole\k_pole4.x
+
+overhead25,structures\pole\overhead25.x
+overhead45,structures\pole\overhead45.x
+overhead100,structures\pole\overhead100.x
 
 form_l,structures\platform\form_l.x
 form_cl,structures\platform\form_cl.x
@@ -30,6 +49,15 @@ slope_r,structures\platform\slope_r.x
 step_l,structures\platform\step_l.x
 step_r,structures\platform\step_r.x
 
+k_form_l,structures\platform\kintetsu\form_l.x
+k_form_cl,structures\platform\kintetsu\form_cl.x
+k_form_r,structures\platform\kintetsu\form_r.x
+k_form_cr,structures\platform\kintetsu\form_cr.x
+k_form_l100,structures\platform\kintetsu\form_l100.x
+k_form_cl100,structures\platform\kintetsu\form_cl100.x
+k_form_r100,structures\platform\kintetsu\form_r100.x
+k_form_cr100,structures\platform\kintetsu\form_cr100.x
+
 bar2_l1,structures\crossing\bar2_l1.x
 bar2_l2,structures\crossing\bar2_l2.x
 bar2_r1,structures\crossing\bar2_r1.x
@@ -38,10 +66,15 @@ bar5_l1,structures\crossing\bar5_l1.x
 bar5_l2,structures\crossing\bar5_l2.x
 bar5_r1,structures\crossing\bar5_r1.x
 bar5_r2,structures\crossing\bar5_r2.x
+bar8_l1,structures\crossing\bar8_l1.x
+bar8_l2,structures\crossing\bar8_l2.x
+bar8_r1,structures\crossing\bar8_r1.x
+bar8_r2,structures\crossing\bar8_r2.x
 crs_l,structures\crossing\crs_l.x
 crs_r,structures\crossing\crs_r.x
 rail_crs1_2,structures\crossing\rail_crs1_2.x
 rail_crs1_5,structures\crossing\rail_crs1_5.x
+rail_crs1_8,structures\crossing\rail_crs1_8.x
 between_crs1_2,structures\crossing\between_crs1_2.x
 between_crs1_5,structures\crossing\between_crs1_5.x
 
@@ -58,14 +91,21 @@ freepole,structures\pole\freepole.x
 25_o,structures\spdlim\25_o.x
 30_o,structures\spdlim\30_o.x
 35_o,structures\spdlim\35_o.x
-end_1,structures\spdlim\end1.x
-white_1,structures\spdlim\white1.x
+end2,structures\spdlim\end2.x
+white2,structures\spdlim\white2.x
 white_o,structures\spdlim\white_o.x
 
 stop3,structures\stop\stop3.x
+stop4,structures\stop\stop4.x
 carstop,structures\carstop\carstop.x
 shed,structures\shed\shed.x
+front1,structures\shed\front1.x
+front2,structures\shed\front2.x
 
-m,structures\train\train_m.x
-t,structures\train\train_t.x
+m,structures\train\mie\m.x
+m_off,structures\train\mie\m_off.x
+t,structures\train\mie\t.x
+k_tc,structures\train\kintetsu\tc.x
+k_m,structures\train\kintetsu\m.x
+k_mc,structures\train\kintetsu\mc.x
 loco,structures\train\loco\loco.x

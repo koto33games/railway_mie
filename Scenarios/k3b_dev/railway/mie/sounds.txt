@@ -1,6 +1,16 @@
 bvets sound list 2.00
 
-mtmt,sounds\mtmt.wav,1
+for_ynym_l,sounds\for_ynym_l.wav,1
+for_ynym_r,sounds\for_ynym_r.wav,1
+
+trmnl2,sounds\trmnl2.wav,1
+trmnl3,sounds\trmnl3.wav,1
+
+nkgwr1,sounds\nkgwr1.wav,1
+nkgwr2,sounds\nkgwr2.wav,1
+
+mtmt1,sounds\mtmt1.wav,1
+mtmt2,sounds\mtmt2.wav,1
 
 kwsm1,sounds\kwsm1.wav,1
 kwsm2,sounds\kwsm2.wav,1
@@ -20,7 +30,5 @@ nkkmn2,sounds\nkkmn2.wav,1
 ynym1,sounds\ynym1.wav,1
 ynym2,sounds\ynym2.wav,1
 
-whistle1_l,sounds\whistle1_l.wav,1
-whistle1_r,sounds\whistle1_r.wav,1
-whistle2_l,sounds\whistle2_l.wav,1
-whistle2_r,sounds\whistle2_r.wav,1
+leave,sounds\leave.wav,1
+bell,sounds\bell.wav,1

@@ -1,0 +1,164 @@
+bvets map 2.02
+
+structure.load('..\structures.txt');
+signal.load('..\signals.txt');
+section.setspeedlimit(0,35,);
+sound.load('..\sounds.txt');
+sound3d.load('..\sounds3d.txt');
+station.load('..\stations\stations.txt');
+train['1'].load('..\train.txt','1',-1);
+train['2'].load('..\train.txt','2',-1);
+train['3'].load('..\train.txt','1',-1);
+
+curve.setgauge(0.762);
+curve.setcenter(0.381);
+curve.setfunction(0);
+
+track['grass'].cant.setgauge(0.762);
+track['grass'].cant.setcenter(0.381);
+track['grass'].cant.setfunction(0);
+
+track['1'].cant.setgauge(0.762);
+track['1'].cant.setcenter(0.381);
+track['1'].cant.setfunction(0);
+
+track['2'].cant.setgauge(0.762);
+track['2'].cant.setcenter(0.381);
+track['2'].cant.setfunction(0);
+
+track['3'].cant.setgauge(0.762);
+track['3'].cant.setcenter(0.381);
+track['3'].cant.setfunction(0);
+
+track['4'].cant.setgauge(0.762);
+track['4'].cant.setcenter(0.381);
+track['4'].cant.setfunction(0);
+
+track['5'].cant.setgauge(0.762);
+track['5'].cant.setcenter(0.381);
+track['5'].cant.setfunction(0);
+
+track['6'].cant.setgauge(1.435);
+track['6'].cant.setcenter(0.7175);
+track['6'].cant.setfunction(0);
+
+track['7'].cant.setgauge(1.435);
+track['7'].cant.setcenter(0.7175);
+track['7'].cant.setfunction(0);
+
+track['8'].cant.setgauge(1.435);
+track['8'].cant.setcenter(0.7175);
+track['8'].cant.setfunction(0);
+
+track['9'].cant.setgauge(1.435);
+track['9'].cant.setcenter(0.7175);
+track['9'].cant.setfunction(0);
+
+track['10'].cant.setgauge(1.435);
+track['10'].cant.setcenter(0.7175);
+track['10'].cant.setfunction(0);
+
+track['11'].cant.setgauge(1.435);
+track['11'].cant.setcenter(0.7175);
+track['11'].cant.setfunction(0);
+
+background.change('bg');
+
+include '..\map_track.txt';
+include '..\map_overhead.txt';
+include '..\map_sig.txt';
+include '..\map_crs.txt';
+include '..\map_yokkaichi.txt';
+
+#駅
+1363;
+	station['utsube'].put(-1,-2,2);
+1997;
+	station['ogoso'].put(-1,-2,2);
+2693;
+	station['oiwake'].put(-1,-2,2);
+3423;
+	station['tomari'].put(-1,-2,2);
+4506;
+	station['minamihinaga'].put(1,-2,2);
+5221;
+	station['hinaga'].put(-1,-2,2);
+5976;
+	station['akahori'].put(-1,-2,2);
+6328;
+	station['hamada'].put(0,-2,2);
+7111;
+	station['yokkaichi'].put(1,-2,2);
+7962;
+	station['horiki'].put(0,-2,2);
+8880;
+	station['nakagawara'].put(-1,-2,2);
+9337;
+	station['seijushomae'].put(0,-2,2);
+9999;
+	station['isematsumoto'].put(-1,-2,2);
+11677;
+	station['komo'].put(0,-2,2);
+12462;
+	station['isekawashima'].put(-1,-2,2);
+13876;
+	station['takatsuno'].put(-1,-2,2);
+15900;
+	station['sakura'].put(-1,-2,2);
+16761;
+	station['kamori'].put(0,-2,2);
+17872;
+	station['shukuno'].put(0,-2,2);
+18553;
+	station['komono'].put(-1,-2,2);
+19845;
+	station['nakakomono'].put(1,-2,2);
+22640;
+	station['yunoyama'].put(1,-2,2);
+
+#他列車
+0;
+	train['1'].enable('11:26:00');
+	train['2'].enable('11:30:19');
+	train['3'].enable('11:39:30');
+
+3381;
+	train['1'].stop(0,0,1.2,20);
+2650;
+	train['1'].stop(1.5,0,0,0);
+
+5937;
+	train['2'].stop(0,0,1.2,20);
+5181;
+	train['2'].stop(1.5,0,0,0);
+
+7078;
+	train['3'].stop(0,0,1.2,20);
+6295;
+	train['3'].stop(1.5,0,0,0);
+
+#信号操作
+1382;
+	pretrain.pass('11:19:30');
+3260;
+	pretrain.pass('11:19:30');
+3438;
+	pretrain.pass('11:19:30');
+5119;
+	pretrain.pass('11:25:25');
+5235;
+	pretrain.pass('11:25:25');
+6173;
+	pretrain.pass('11:32:45');
+6349;
+	pretrain.pass('11:32:45');
+6808;
+	pretrain.pass('11:32:45');
+7168;
+	pretrain.pass('11:32:45');
+9820;
+	pretrain.pass('11:39:30');
+22466;
+	pretrain.pass('11:39:30');
+22675;
+	pretrain.pass('23:59:59');
